@@ -1,1 +1,2 @@
-![plan???](https://vk.com/doc50172630_437705893?hash=db3d40824499d98def&dl=2991515f775764a679)Welcome to the Game wiki!
+Welcome to the Game wiki!
+![plan???](https://pp.vk.me/c626517/v626517630/1b630/GKq1cy-WgN4.jpg)
